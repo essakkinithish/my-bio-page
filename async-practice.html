@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Async JavaScript Practice</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; padding: 20px; max-width: 650px; margin: auto; }
+    section { border: 1px solid #ccc; border-radius: 10px; padding: 16px; margin-bottom: 16px; }
+    button { background: #2F6FDB; color: white; border: 0; padding: 8px 16px; border-radius: 6px; cursor: pointer; margin: 4px 4px 4px 0; }
+    button:disabled { background: gray; cursor: not-allowed; }
+    input { padding: 8px; border: 1px solid #ccc; border-radius: 6px; width: 100%; margin-bottom: 8px; }
+    .big { font-size: 40px; margin: 8px 0; }
+    .error { color: red; }
+    .ok { color: green; }
+    #welcome { background: #E6F7F1; color: #13A386; padding: 12px; border-radius: 8px; font-weight: bold; margin-bottom: 16px; }
+    #welcome:empty { display: none; }
+    blockquote { margin: 8px 0; font-style: italic; }
+  </style>
+</head>
+<body>
+  <p><a href="portfolio.html">← Back to portfolio</a></p>
+  <h1>Async JavaScript Practice</h1>
+  <div id="welcome"></div>
+
+  <section>
+    <h2>1. setTimeout</h2>
+    <button id="timeoutBtn">Say hello after 2 seconds</button>
+    <p id="timeoutMsg"></p>
+  </section>
+
+  <section>
+    <h2>2. Countdown (setInterval)</h2>
+    <div class="big" id="countdown">10</div>
+    <button id="startBtn">Start</button>
+    <button id="stopBtn">Stop</button>
+    <button id="resetBtn">Reset</button>
+  </section>
+
+  <section>
+    <h2>3. Stopwatch</h2>
+    <div class="big" id="stopwatch">00:00</div>
+    <button id="swStart">Start</button>
+    <button id="swStop">Stop</button>
+    <button id="swReset">Reset</button>
+  </section>
+
+  <section>
+    <h2>4. Live clock</h2>
+    <div class="big" id="clock"></div>
+  </section>
+
+  <section>
+    <h2>5. Users (Fetch + search)</h2>
+    <button id="loadBtn">Load users</button>
+    <input id="search" placeholder="Search by name">
+    <p id="userStatus"></p>
+    <ul id="userList"></ul>
+  </section>
+
+  <section>
+    <h2>6. Posts (Fetch)</h2>
+    <button id="postBtn">Load 5 posts</button>
+    <p id="postStatus"></p>
+    <ul id="postList"></ul>
+  </section>
+
+  <section>
+    <h2>7. Random quote (Fetch)</h2>
+    <button id="quoteBtn">New quote</button>
+    <p id="quoteStatus"></p>
+    <blockquote id="quoteText"></blockquote>
+    <p id="quoteAuthor"></p>
+  </section>
+
+  <section>
+    <h2>8. try / catch (JSON check)</h2>
+    <input id="jsonInput" placeholder='Type JSON, example: {"name":"Nithish"}'>
+    <button id="parseBtn">Check JSON</button>
+    <p id="parseOut"></p>
+  </section>
+
+  <script src="async-practice.js"></script>
+</body>
+</html>
