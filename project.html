@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JS Projects</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; padding: 20px; max-width: 600px; margin: auto; }
+    body.dark { background: #14213D; color: white; }
+    section { border: 1px solid #ccc; border-radius: 10px; padding: 16px; margin-bottom: 16px; }
+    button { background: #2F6FDB; color: white; border: 0; padding: 8px 16px; border-radius: 6px; cursor: pointer; margin: 4px; }
+    button:hover { background: #1f55b0; }
+    input { padding: 8px; border: 1px solid #ccc; border-radius: 6px; }
+    #count { font-size: 48px; margin: 8px 0; }
+    li { margin: 6px 0; cursor: pointer; }
+    li.done span { text-decoration: line-through; color: gray; }
+    .error { color: red; }
+  </style>
+</head>
+<body>
+  <h1>My JS Projects</h1>
+
+  <section>
+    <h2>1. Counter</h2>
+    <div id="count">0</div>
+    <button id="minus">-</button>
+    <button id="reset">Reset</button>
+    <button id="plus">+</button>
+  </section>
+
+  <section>
+    <h2>2. Dark Mode</h2>
+    <button id="darkBtn">Toggle dark mode</button>
+  </section>
+
+  <section>
+    <h2>3. Tip Calculator </h2>
+    <input id="bill" type="number" placeholder="Bill amount">
+    <select id="tipPercent">
+        <option value="5">5%</option>
+        <option value="10" selected>10%</option>
+        <option value="15">15%</option>
+    </select>
+    <button id="tipBtn">Calculate</button>
+    <p id="tipOut"></p>
+  </section>
+
+  <section>
+    <h2>4. To-do List</h2>
+    <p id="taskCount"></p>
+    <input id="task" placeholder="New task">
+    <button id="addTask">Add</button>
+    <ul id="taskList"></ul>
+  </section>
+  <section>
+  <h2>5. Guess the Number (1-10)</h2>
+  <input id="guess" type="number" placeholder="Your guess">
+  <button id="guessBtn">Guess</button>
+  <button id="newGame">New game</button>
+  <p id="hint"></p>
+  <p id="tries"></p>
+</section>
+  
+
+  <script src="project.js"></script>
+</body>
+</html>
