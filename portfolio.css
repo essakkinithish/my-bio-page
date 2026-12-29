@@ -46,7 +46,8 @@ section {
 }
 
 section h2 { color: #2980b9; }
-.card {
+
+.cards {
   display: flex;
   flex-wrap: wrap;
   gap: 15px;
