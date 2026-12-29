@@ -46,12 +46,12 @@ section {
 }
 
 section h2 { color: #2980b9; }
-
-.cards {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 15px;
+.card {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
 }
+
 
 .card {
   background: #f4f4f4;
@@ -96,8 +96,4 @@ footer {
   font-size: 14px;
   margin: 0;
 }
-.card {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 12px;
-}
+
