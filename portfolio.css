@@ -91,7 +91,27 @@ footer {
   font-size: 16px;
   margin: 10px 0 5px;
 }
+#certificates {
+  max-width: 1100px;
+}
 
+#certificates .cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+@media (max-width: 900px) {
+  #certificates .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  #certificates .cards {
+    grid-template-columns: 1fr;
+  }
+}
 .cert p {
   font-size: 14px;
   margin: 0;
